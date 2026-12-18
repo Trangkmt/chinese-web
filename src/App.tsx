@@ -3,6 +3,7 @@ import { Layout } from './components/Layout';
 import { DAILY_QUESTS, INITIAL_PROFILE } from './data/mockData';
 import { Dashboard } from './pages/Dashboard';
 import { LearningPath } from './pages/LearningPath';
+import { LessonZero } from './pages/LessonZero';
 import { Vocabulary } from './pages/Vocabulary';
 import { WritingPractice } from './pages/WritingPractice';
 
@@ -18,6 +19,7 @@ export function App() {
             }
           />
           <Route path="/path" element={<LearningPath />} />
+          <Route path="/lesson/0" element={<LessonZero />} />
           <Route path="/vocab" element={<Vocabulary />} />
           <Route path="/writing" element={<WritingPractice />} />
         </Routes>

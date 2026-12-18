@@ -1,75 +1,18 @@
-import { DailyQuest, HskUnit, LearnerProfile, VocabCard } from '../types/rpg';
+import { DailyQuest, LearnerProfile, VocabCard } from '../types/rpg';
 
 export const INITIAL_PROFILE: LearnerProfile = {
   name: 'Vô Danh Tiểu Tốt',
-  title: 'Sơ Nhập Giang Hồ',
+  title: 'Mới nhập môn',
   realm: 'Học đồ',
-  level: 3,
-  exp: 340,
-  nextLevelExp: 500,
-  streakDays: 7,
-  wordsMastered: 68,
-  hanziWritten: 142,
+  level: 1,
+  exp: 0,
+  nextLevelExp: 100,
+  streakDays: 0,
+  wordsMastered: 0,
+  hanziWritten: 0,
   dailyGoalMinutes: 20,
-  minutesToday: 14,
+  minutesToday: 0,
 };
-
-export const HSK_UNITS: HskUnit[] = [
-  {
-    id: 'hsk-1',
-    level: 1,
-    title: 'HSK 1 · Nhập Môn Tâm Pháp',
-    subtitle: '150 từ vựng nền tảng, chào hỏi & số đếm',
-    progress: 72,
-    wordCount: 150,
-    status: 'active',
-  },
-  {
-    id: 'hsk-2',
-    level: 2,
-    title: 'HSK 2 · Sơ Khởi Kiếm Chiêu',
-    subtitle: '300 từ vựng giao tiếp sinh hoạt hằng ngày',
-    progress: 18,
-    wordCount: 150,
-    status: 'active',
-  },
-  {
-    id: 'hsk-3',
-    level: 3,
-    title: 'HSK 3 · Hành Tẩu Giang Hồ',
-    subtitle: '600 từ vựng, câu phức & đọc hiểu ngắn',
-    progress: 0,
-    wordCount: 300,
-    status: 'locked',
-  },
-  {
-    id: 'hsk-4',
-    level: 4,
-    title: 'HSK 4 · Danh Môn Chính Phái',
-    subtitle: '1200 từ vựng, thảo luận chủ đề xã hội',
-    progress: 0,
-    wordCount: 600,
-    status: 'locked',
-  },
-  {
-    id: 'hsk-5',
-    level: 5,
-    title: 'HSK 5 · Cao Thủ Nội Công',
-    subtitle: '2500 từ vựng, đọc báo chí & văn học',
-    progress: 0,
-    wordCount: 1300,
-    status: 'locked',
-  },
-  {
-    id: 'hsk-6',
-    level: 6,
-    title: 'HSK 6 · Nhất Đại Tông Sư',
-    subtitle: '5000+ từ vựng, thành ngữ & diễn đạt tinh thông',
-    progress: 0,
-    wordCount: 2500,
-    status: 'locked',
-  },
-];
 
 export const SAMPLE_VOCAB: VocabCard[] = [
   {
@@ -120,30 +63,12 @@ export const SAMPLE_VOCAB: VocabCard[] = [
 
 export const DAILY_QUESTS: DailyQuest[] = [
   {
-    id: 'q1',
-    title: 'Ôn tập 10 thẻ từ vựng HSK 1',
-    rewardExp: 50,
-    current: 6,
-    target: 10,
-    completed: false,
-    route: '/vocab',
-  },
-  {
-    id: 'q2',
-    title: 'Luyện viết 5 chữ Hán trên ô Mễ (米字格)',
-    rewardExp: 60,
-    current: 3,
-    target: 5,
-    completed: false,
-    route: '/writing',
-  },
-  {
-    id: 'q3',
-    title: 'Hoàn thành 1 bài kiểm tra Pinyin',
-    rewardExp: 40,
-    current: 1,
+    id: 'lesson-0',
+    title: 'Hoàn thành Bài 0: chữ Hán, Pinyin và nghĩa',
+    rewardExp: 0,
+    current: 0,
     target: 1,
-    completed: true,
-    route: '/path',
+    completed: false,
+    route: '/lesson/0',
   },
 ];

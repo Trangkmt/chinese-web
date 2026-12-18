@@ -14,16 +14,6 @@ export interface LearnerProfile {
   minutesToday: number;
 }
 
-export interface HskUnit {
-  id: string;
-  level: 1 | 2 | 3 | 4 | 5 | 6;
-  title: string;
-  subtitle: string;
-  progress: number; // 0 - 100
-  wordCount: number;
-  status: 'completed' | 'active' | 'locked';
-}
-
 export interface VocabCard {
   id: string;
   hanzi: string;

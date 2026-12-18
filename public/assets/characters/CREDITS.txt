@@ -1,0 +1,36 @@
+Character preview art
+
+These are official promotional preview images from LinXueLian's itch.io pages,
+not the complete character sprite packs. The game uses these for selection
+thumbnails and as fallback art for characters without extracted sprites; the
+source image files are not edited.
+
+Murong Yi (Xianxia)
+Source: https://linxuelian.itch.io/charres-xxwx-murongyi
+Author: LinXueLian
+License stated on the source page: Creative Commons Attribution 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+Yuan Sanshan (Xianxia)
+Source: https://linxuelian.itch.io/charres-yuansanshan
+Author: LinXueLian
+License stated on the source page: Creative Commons Attribution 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+Yang Ertian (Xianxia Wuxia)
+Source: https://linxuelian.itch.io/charres-yangertian
+Author: LinXueLian
+License stated on the source page: Creative Commons Attribution 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+Additional character packs found for possible future use:
+SAM (Xianxia): https://linxuelian.itch.io/charres-xxwx-sam-xianxia
+AVD: https://linxuelian.itch.io/charres-glb-avd-si
+
+Murong Yi - Gold Sect Series expression sprites
+Source: https://linxuelian.itch.io/charres-xxwx-murongyi
+Author credit in the provided archive: linxuelian.itch.io
+License stated on the source page: Creative Commons Attribution 4.0
+https://creativecommons.org/licenses/by/4.0/
+The original archive is preserved at client/src/characters/GOLD_SECT_BASE_PACK.zip.
+Extracted sprites in murong-yi-gold-sect/ are used for story expressions.
