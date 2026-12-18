@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Be Vietnam Pro", "Noto Sans SC", system-ui, -apple-system, sans-serif;
+  --font-hanzi: "Noto Serif SC", "Noto Sans SC", serif;
+  --color-paper: #FAF6ED;
+  --color-paper-card: #FFFDF8;
+  --color-ink: #1E1B18;
+  --color-ink-muted: #6B635B;
+  --color-cinnabar: #B91C1C;
+  --color-jade: #0F766E;
+  --color-gold: #D97706;
+  --color-border-warm: #E7DFD1;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+  }
+}
+
+.font-hanzi {
+  font-family: var(--font-hanzi);
+}
+
+/* Custom subtle scroll-bar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F3ECE0;
+}
+::-webkit-scrollbar-thumb {
+  background: #D6CBB8;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B8A992;
+}
